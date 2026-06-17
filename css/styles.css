@@ -1,0 +1,548 @@
+:root {
+  --gold: #d5966c;
+  --black: #151515;
+  --gray: #444444;
+  --white: #ffffff;
+  --font-heading: "Big Shoulders Display", Impact, sans-serif;
+  --font-body: "Outfit", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--black);
+  background: var(--white);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+.button__text {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 60px;
+  line-height: 55px;
+}
+
+h2 {
+  font-size: 50px;
+  line-height: 45px;
+}
+
+p,
+address {
+  color: var(--gray);
+  font-style: normal;
+  font-weight: 300;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero__image {
+  height: 240px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__dark {
+  display: none;
+}
+
+.hero__content {
+  padding: 32px 16px 120px;
+}
+
+.hero__content p {
+  margin-top: 32px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: stretch;
+  height: 72px;
+  margin-top: 32px;
+  color: var(--white);
+}
+
+.button__text,
+.button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.button__text {
+  min-width: 204px;
+  padding: 0 32px;
+  background: var(--black);
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 3.64px;
+}
+
+.button__icon {
+  width: 56px;
+  background: var(--gold);
+  color: var(--white);
+}
+
+.button__icon img {
+  width: 10px;
+  height: 25px;
+}
+
+.button:hover .button__text {
+  background: var(--gold);
+}
+
+.button:hover .button__icon {
+  background: var(--black);
+}
+
+.button--back {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  margin: 0;
+}
+
+.gallery-intro,
+.gallery-grid {
+  padding: 0 16px;
+}
+
+.gallery-intro {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 25px;
+  margin-top: 0;
+}
+
+.gallery-intro__text p {
+  margin-top: 21px;
+}
+
+.gallery-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+  margin-bottom: 120px;
+}
+
+.gallery-grid img {
+  height: auto;
+}
+
+.gallery-grid .gallery-grid__corridor {
+  height: 313px;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+.gallery-grid__card {
+  padding: 48px 24px 47px;
+  color: var(--white);
+  background: var(--black);
+}
+
+.gallery-grid__card p {
+  margin-top: 24px;
+  color: var(--white);
+}
+
+.site-footer {
+  display: grid;
+  gap: 38px;
+  padding: 48px 32px;
+}
+
+.site-footer--dark {
+  color: var(--white);
+  background: var(--black);
+}
+
+.site-footer--gold {
+  color: var(--black);
+  background: var(--gold);
+}
+
+.site-footer__logo {
+  display: block;
+  width: 110px;
+  transition: transform 0.2s ease;
+}
+
+.site-footer__logo:hover {
+  transform: translateY(-2px);
+}
+
+.site-footer p {
+  max-width: 430px;
+  color: inherit;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.social-list {
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-list a {
+  display: inline-flex;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.social-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.site-footer--dark .social-list a:hover {
+  color: var(--gold);
+}
+
+.site-footer--gold .social-list a:hover {
+  color: var(--white);
+}
+
+.map-section {
+  position: relative;
+  height: 550px;
+  overflow: hidden;
+}
+
+.map-image {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.map-pin {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  width: 66px;
+  height: 88px;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+}
+
+.location-info {
+  display: grid;
+  gap: 48px;
+  padding: 48px 16px 56px;
+  color: var(--white);
+  background: var(--black);
+}
+
+.location-info h1 {
+  color: var(--white);
+  font-size: 50px;
+  line-height: 45px;
+}
+
+.location-info h2 {
+  color: var(--gold);
+  font-size: 32px;
+  line-height: 32px;
+}
+
+.location-info address {
+  margin-top: 20px;
+  color: var(--white);
+}
+
+.location-info p {
+  margin-top: 20px;
+  color: var(--white);
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  h1 {
+    font-size: 70px;
+    line-height: 65px;
+  }
+
+  h2 {
+    font-size: 50px;
+    line-height: 45px;
+  }
+
+  .hero {
+    min-height: 700px;
+  }
+
+  .hero__image {
+    display: block;
+    width: 437px;
+    height: 700px;
+    object-position: center;
+  }
+
+  .hero__content {
+    position: absolute;
+    top: 145px;
+    left: 389px;
+    width: 339px;
+    padding: 0;
+  }
+
+  .hero__content p {
+    margin-top: 48px;
+  }
+
+  .gallery-intro,
+  .gallery-grid {
+    width: calc(100% - 80px);
+    max-width: 1110px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 0;
+  }
+
+  .gallery-intro {
+    display: grid;
+    grid-template-columns: 223px 1fr;
+    gap: 68px;
+    align-items: start;
+    margin-top: 120px;
+  }
+
+  .gallery-intro img {
+    min-height: 400px;
+    object-fit: cover;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 280px;
+    grid-template-rows: 313px 396px;
+    gap: 11px;
+    margin-top: 11px;
+  }
+
+  .gallery-grid .gallery-grid__bench {
+    grid-row: 1 / 3;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .gallery-grid .gallery-grid__corridor {
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  .gallery-grid__card {
+    padding: 85px 28px 0;
+  }
+
+  .site-footer {
+    grid-template-columns: 160px 1fr auto;
+    gap: 64px;
+    align-items: start;
+    padding: 56px 40px;
+  }
+
+  .site-footer__logo {
+    width: 160px;
+    height: 58px;
+  }
+
+  .map-section {
+    height: 600px;
+  }
+
+  .button--back {
+    left: 39px;
+  }
+
+  .location-info {
+    grid-template-columns: 223px 1fr;
+    gap: 68px;
+    padding: 88px 40px 80px;
+  }
+
+  .location-info h1 {
+    font-size: 55px;
+    line-height: 50px;
+  }
+}
+
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 96px;
+    line-height: 88px;
+  }
+
+  h2 {
+    font-size: 60px;
+    line-height: 60px;
+  }
+
+  .hero {
+    min-height: 800px;
+  }
+
+  .hero__dark {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: auto;
+    bottom: 0;
+    left: 0;
+    width: calc((100vw - 1110px) / 2 + 285px);
+    background: var(--black);
+  }
+
+  .hero__image {
+    width: 540px;
+    margin-left: calc((100vw - 1110px) / 2 + 285px);
+  }
+
+  .hero__image {
+    height: 800px;
+  }
+
+  .hero__content {
+    top: 190px;
+    left: 50%;
+    width: 350px;
+    transform: translateX(205px);
+  }
+
+  .hero__content h1 {
+    position: absolute;
+    left: -735px;
+    width: 520px;
+    color: var(--white);
+  }
+
+  .hero__content p {
+    margin-top: 0;
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  .hero__content .button {
+    margin-top: 64px;
+  }
+
+  .gallery-intro,
+  .gallery-grid {
+    width: 1110px;
+  }
+
+  .gallery-intro {
+    grid-template-columns: 350px 635px;
+    gap: 125px;
+    margin-top: 180px;
+  }
+
+  .gallery-intro img {
+    height: 400px;
+  }
+
+  .gallery-intro__text {
+    width: 350px;
+  }
+
+  .gallery-intro__text p,
+  .gallery-grid__card p {
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 635px 445px;
+    grid-template-rows: 313px 377px;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 180px;
+  }
+
+  .gallery-grid__card {
+    padding: 65px 48px 0;
+  }
+
+  .site-footer {
+    grid-template-columns: 160px 430px auto;
+    justify-content: center;
+    gap: 140px;
+    padding: 80px 40px;
+  }
+
+  .map-section {
+    height: 600px;
+  }
+
+  .map-pin {
+    top: 50%;
+  }
+
+  .button--back {
+    left: calc((100vw - 1110px) / 2);
+  }
+
+  .location-info {
+    grid-template-columns: 350px 540px;
+    justify-content: center;
+    gap: 220px;
+    padding: 104px 40px 128px;
+  }
+
+  .location-info h1 {
+    font-size: 70px;
+    line-height: 70px;
+  }
+
+  .location-info h2 {
+    font-size: 36px;
+    line-height: 36px;
+  }
+
+  .location-info p,
+  .location-info address {
+    font-size: 22px;
+    line-height: 32px;
+  }
+}
